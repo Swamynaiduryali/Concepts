@@ -17,6 +17,8 @@ import { LiftingStatePage } from "./pages/concepts/LiftingStatePage";
 import { LazySuspensePage } from "./pages/concepts/LazySuspensePage";
 import { HocPage } from "./pages/concepts/HocPage";
 import { ReduxTestPage } from './pages/ReduxTestPage';
+import { ResumePage } from './pages/ResumePage';
+import { WorkLogPage } from './pages/WorkLogPage';
 
 function App () {
   return (
@@ -41,6 +43,8 @@ function App () {
           <Route path="/concepts/hoc" element={<HocPage />} />
           <Route path="/userManagementApp" element={<UserManagementApp />} />
           <Route path="/reduxTesting" element={<ReduxTestPage />} />
+          <Route path="/resume" element={<ResumePage />} />
+          <Route path="/work-log" element={<WorkLogPage />} />
         </Routes>
       </div>
     </div>

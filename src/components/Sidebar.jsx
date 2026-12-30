@@ -59,6 +59,10 @@ export const Sidebar = () => {
 
             <div style={sectionTitle}>State Management</div>
             <Link to='/reduxTesting' style={linkStyle}>Redux Toolkit</Link>
+
+            <div style={sectionTitle}>Career</div>
+            <Link to='/resume' style={linkStyle}>Resume</Link>
+            <Link to='/work-log' style={linkStyle}>Work Log</Link>
         </div>
     )
 }
